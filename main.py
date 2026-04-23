@@ -1,0 +1,2 @@
+import cash
+cash.main()
